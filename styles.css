@@ -1,0 +1,17 @@
+body {
+    background-color: lightseagreen;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.25;
+    margin: 16px;
+}
